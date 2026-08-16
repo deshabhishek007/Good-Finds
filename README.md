@@ -189,7 +189,8 @@ List of Good Finds for Developer / Marketers / Blogger.
 
 ### Video Tools
 - [Wistia](https://www.wistia.com) - Video platform for marketers.
-- [Lumen5](https://lumen5.com) - Convert Blogpost into 480p Video for free. 
+- [Lumen5](https://lumen5.com) - Convert Blogpost into 480p Video for free.
+- [videos.social](https://videos.social/?utm_source=deshabhishek007-good-finds&utm_medium=directory&utm_campaign=listing-wave-d) - Convert blogs, PDFs, and prompts into editable faceless videos. 
 - [Animoto](https://animoto.com/) - Convert Images into videos, has mobile apps too.
 
 ### Web Site Check
