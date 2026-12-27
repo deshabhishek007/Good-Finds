@@ -9,6 +9,7 @@ _Links last checked in December 2026._
  - [Huginn](https://github.com/huginn/huginn) - Self hosted, hackable version of IFTTT and Zapier.
  - [Phantombuster](https://phantombuster.com) - Data Scraping and Hackable APIs.
  - [Later](https://later.com/) - Another Scheduling Tool. Paid, with a 14-day trial.
+ - [Sofia](https://www.sofia-post.com/en) - Draft and schedule social posts via WhatsApp. Free for four posts per network per month.
  - [InstaPy](https://github.com/InstaPy/InstaPy) - Tool for automated Instagram interactions. Read Instagram's terms first, automation can get an account blocked.
  - [n8n](https://n8n.io/) - Workflow automation with AI steps. Free to self host.
  - [Activepieces](https://www.activepieces.com/) - Zapier style automation with an open source core.
