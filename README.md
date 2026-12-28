@@ -56,6 +56,7 @@ _Links last checked in December 2026._
 - [LinkedIn Ad Library](https://www.linkedin.com/ad-library/) - Search ads running on LinkedIn.
 - [Wayback Machine](https://web.archive.org/) - See how a website looked in the past.
 - [Ahrefs Traffic Checker](https://ahrefs.com/traffic-checker) - Estimate the search traffic of any website.
+- [Vaneform](https://vaneform.com/) - Compare estimated monthly visits, traffic sources and top countries across websites. Free daily lookups.
 
 ### Content Creation Tools
 - [HitPaw Image Watermark Remover](https://online.hitpaw.com/photo-watermark-remover.html) - Remove watermarks from your own images online, no photo editing skill required!
