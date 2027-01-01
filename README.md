@@ -15,6 +15,7 @@ _Links last checked in December 2026._
  - [Node-RED](https://nodered.org/) - Connect devices, APIs and services in a browser based flow editor. Open source.
  - [Windmill](https://www.windmill.dev/) - Turn scripts into workflows and internal apps. Free to self host.
  - [Kestra](https://kestra.io/) - Schedule and run workflows written in YAML. Open source.
+ - [aiFetchly](https://www.aifetchly.com/) - Local-first desktop AI agent for business automation. Freemium, with a free Community plan.
 
 ### Best AI Tools
 - [Excuses.ai](https://excuses.ai/) - Make excuses by using AI
